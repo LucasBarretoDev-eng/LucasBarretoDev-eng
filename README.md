@@ -1,6 +1,6 @@
 # Olá, eu sou Lucas Barreto 
 
- Estudante de Engenharia de Software - 1° Semestre
+ Estudante de Engenharia de Software - 2° Semestre
  Atualmente aprendendo desenvolvimento web e banco de dados, 
  Interessado em tecnologia, programação e segurança da informação
 
